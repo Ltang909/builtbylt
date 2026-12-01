@@ -139,6 +139,46 @@ function wr_slack_notify(string $title, array $fields): void
     curl_close($ch);
 }
 
+function wr_posthog_capture(string $email, array $properties): void
+{
+    // Server-side PostHog event for the Quartermaster project, so an
+    // accepted submission is recorded even when the visitor's browser
+    // blocks or misses client-side capture. Configured server-side
+    // only, in the same private relay-config.php as the Slack
+    // webhook: add 'posthog_api_key' => '<project api key>'.
+    // Missing file or empty key means no event. Fires only after
+    // Attio accepts, and the result is ignored on purpose: a PostHog
+    // outage must never affect a form submission. The email itself
+    // is never sent; the distinct id is its SHA-256 hash, and the
+    // properties carry no personal details.
+    $cfgFile = dirname(__DIR__, 2) . '/private/relay-config.php';
+    if (!is_file($cfgFile)) {
+        return;
+    }
+    $cfg = require $cfgFile;
+    $key = is_array($cfg) ? (string)($cfg['posthog_api_key'] ?? '') : '';
+    if (strpos($key, 'phc_') !== 0) {
+        return;
+    }
+    $properties = array_filter($properties, function ($v) { return $v !== ''; });
+    $payload = [
+        'api_key'     => $key,
+        'event'       => 'qm_form_submitted',
+        'distinct_id' => hash('sha256', strtolower(trim($email))),
+        'properties'  => $properties,
+    ];
+    $ch = curl_init('https://us.i.posthog.com/capture/');
+    curl_setopt_array($ch, [
+        CURLOPT_POST           => true,
+        CURLOPT_HTTPHEADER     => ['Content-Type: application/json'],
+        CURLOPT_POSTFIELDS     => json_encode($payload),
+        CURLOPT_RETURNTRANSFER => true,
+        CURLOPT_TIMEOUT        => 2,
+    ]);
+    curl_exec($ch);
+    curl_close($ch);
+}
+
 $ip = (string)($_SERVER['REMOTE_ADDR'] ?? 'unknown');
 if (!wr_throttle($ip)) {
     http_response_code(429);
@@ -190,6 +230,9 @@ curl_close($ch);
 $ok = $code >= 200 && $code < 300;
 if ($ok) {
     wr_slack_notify('New Wardroom invitation request', [['Email', $email]]);
+    wr_posthog_capture($email, [
+        'form' => 'wardroom',
+    ]);
 }
 http_response_code($ok ? 200 : 502);
 echo json_encode(['ok' => $ok, 'attio_status' => $code, 'error' => $ok ? null : ($err !== '' ? 'forward_failed' : 'attio_rejected')]);
