@@ -139,7 +139,7 @@ function wr_slack_notify(string $title, array $fields): void
     curl_close($ch);
 }
 
-function wr_posthog_capture(string $email, array $properties): void
+function wr_posthog_capture(string $email, array $properties, array $person = []): void
 {
     // Server-side PostHog event for the Quartermaster project, so an
     // accepted submission is recorded even when the visitor's browser
@@ -148,9 +148,10 @@ function wr_posthog_capture(string $email, array $properties): void
     // webhook: add 'posthog_api_key' => '<project api key>'.
     // Missing file or empty key means no event. Fires only after
     // Attio accepts, and the result is ignored on purpose: a PostHog
-    // outage must never affect a form submission. The email itself
-    // is never sent; the distinct id is its SHA-256 hash, and the
-    // properties carry no personal details.
+    // outage must never affect a form submission. The distinct id
+    // is the submitter's email; name and company ride along as
+    // person properties ($set) when the form collects them. The
+    // free-text message is never sent.
     $cfgFile = dirname(__DIR__, 2) . '/private/relay-config.php';
     if (!is_file($cfgFile)) {
         return;
@@ -161,10 +162,15 @@ function wr_posthog_capture(string $email, array $properties): void
         return;
     }
     $properties = array_filter($properties, function ($v) { return $v !== ''; });
+    $properties['email'] = $email;
+    $person = array_filter($person, function ($v) { return $v !== ''; });
+    if ($person !== []) {
+        $properties['$set'] = $person;
+    }
     $payload = [
         'api_key'     => $key,
         'event'       => 'qm_form_submitted',
-        'distinct_id' => hash('sha256', strtolower(trim($email))),
+        'distinct_id' => strtolower(trim($email)),
         'properties'  => $properties,
     ];
     $ch = curl_init('https://us.i.posthog.com/capture/');
@@ -232,6 +238,8 @@ if ($ok) {
     wr_slack_notify('New Wardroom invitation request', [['Email', $email]]);
     wr_posthog_capture($email, [
         'form' => 'wardroom',
+    ], [
+        'email' => $email,
     ]);
 }
 http_response_code($ok ? 200 : 502);
