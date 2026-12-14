@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-12T20:27:37-05:00",
-  "generated_display": "Dec 12, 2026 · 08:27 PM EST",
-  "today": "2026-12-12",
+  "generated_at": "2026-12-14T01:28:15+00:00",
+  "generated_display": "Dec 14, 2026 · 01:28 AM UTC",
+  "today": "2026-12-14",
   "fleet_launch": "2026-11-13",
   "version": "1.0"
  },
@@ -69,7 +69,7 @@
      "actions": 2,
      "tasks_24h": 0,
      "tasks_7d": 0,
-     "last": "Queue empty on 2026-12-12 run; no drafts created.",
+     "last": "Queue empty on 2026-12-13 run; no drafts created.",
      "quality": ""
     },
     {
@@ -105,7 +105,7 @@
      "actions": 5,
      "tasks_24h": 0,
      "tasks_7d": 0,
-     "last": "E2E run 2026-12-12 vs staging: 121 passed, 0 failed, 0 skipped",
+     "last": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
      "quality": ""
     },
     {
@@ -323,7 +323,7 @@
      "actions": 2,
      "tasks_24h": 0,
      "tasks_7d": 0,
-     "last": "US-IL-1: Secure 4090 low, Secure A6000 none, Community 4090 low, Community A6000 none; EUR-IS-1: Secure 4090 low, Secure A6000 none; EU-SE-1: Secure 4090 none, Secure A6000 low; prices 4090 $0.89/$0.34, A6000 $0.69/$0.33",
+     "last": "US-IL-1: Secure 4090 low, Secure A6000 none, Community 4090 low, Community A6000 none; EUR-IS-1: Secure 4090 low, Secure A6000 none; EU-SE-1: Secure 4090 none, Secure A6000 none; prices 4090 $0.89/$0.34, A6000 $0.69/$0.33",
      "quality": ""
     }
    ]
@@ -976,8 +976,8 @@
    "leon_escalation": "Any agent failure, two agents disagreeing, or anything still waiting on Leon's approval when the rollup goes out.",
    "output": "The daily rollup: what the fleet and specialists did, what comes next, and anything flagged up",
    "route": "bum/gm",
-   "tasks_24h": 1,
-   "tasks_7d": 7
+   "tasks_24h": 2,
+   "tasks_7d": 8
   },
   {
    "project": "Leave It to Bum Bum",
@@ -1111,12 +1111,72 @@
    "route": "bum/gm",
    "project": "bum",
    "agent": "Fleet manager rollup",
-   "date": "2026-12-12",
-   "time": "20:30",
+   "date": "2026-12-13",
+   "time": "20:27",
    "title": "Nightly fleet rollup completed",
    "status": "completed",
-   "note": "QA passed Dec 12, E2E 121 passed/0 failed vs staging, competitor weekly Dec 7 unchanged (next run Monday), copy queue empty Dec 12, Runpod latest 20:22 ET US-IL-1 Secure+Community 4090 LOW, EUR-IS-1 Secure 4090 LOW, EU-SE-1 Secure A6000 LOW, prices unchanged. Desk: no Ready rows, no Muse-lane Briefed/Running rows, no Deep Research briefs. 2 items still waiting on Leon.",
-   "deliverable": "Fleet rollup 2026-12-12",
+   "note": "QA passed Dec 13, E2E 121 passed/0 failed vs staging, competitor weekly Dec 7 (next run Monday Dec 14), copy queue empty Dec 13, Runpod last report 16:22 ET Dec 13 with no later hourly reports (ledger still says watching). Desk: no Ready rows, no Muse-lane Briefed/Running rows, no Deep Research briefs. 2 items still waiting on Leon. HQ publish step skipped: builtbylt-repo content failed an execution-risk check, so no generator output or git commands were run in it.",
+   "deliverable": "Fleet rollup 2026-12-13",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/gm",
+   "project": "bum",
+   "agent": "Fleet manager rollup",
+   "date": "2026-12-13",
+   "time": "20:27",
+   "title": "Fleet rollup 2026-12-13",
+   "status": "completed",
+   "note": "",
+   "deliverable": "Fleet rollup 2026-12-13",
+   "type": "Fleet"
+  },
+  {
+   "route": "creative/video",
+   "project": "bum",
+   "agent": "Runpod stock scout",
+   "date": "2026-12-13",
+   "time": "16:22",
+   "title": "Watching stock and prices in US-IL-1, EUR-IS-1, EU-SE-1",
+   "status": "completed",
+   "note": "US-IL-1: Secure 4090 low, Secure A6000 none, Community 4090 low, Community A6000 none; EUR-IS-1: Secure 4090 low, Secure A6000 none; EU-SE-1: Secure 4090 none, Secure A6000 none; prices 4090 $0.89/$0.34, A6000 $0.69/$0.33",
+   "deliverable": "Alert: Secure RTX A6000 catalog shows stock (LOW, 30/30 reads) in EU-SE-1 at $0.69/hr; the staged from-scratch build can run there",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/copy",
+   "project": "bum",
+   "agent": "Fleet copy queue",
+   "date": "2026-12-13",
+   "time": "15:57",
+   "title": "None - copy queue empty",
+   "status": "completed",
+   "note": "Queue empty on 2026-12-13 run; no drafts created.",
+   "deliverable": "",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/qa",
+   "project": "bum",
+   "agent": "Fleet E2E suite",
+   "date": "2026-12-13",
+   "time": "14:06",
+   "title": "Daily Playwright run vs staging",
+   "status": "completed",
+   "note": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
+   "deliverable": "E2E run 2026-11-24: 114 passed, 4 failed",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/qa",
+   "project": "bum",
+   "agent": "Fleet QA check",
+   "date": "2026-12-13",
+   "time": "07:11",
+   "title": "Daily production health check completed - all checks passed",
+   "status": "completed",
+   "note": "All checks passed: 11 core URLs 200, registry.json valid JSON, homepage lede present, pdf-merger FAQ JSON-LD present, all 10 guide/blog pages 200 with prose blog-wide and no duplicate H1/H2, lede CSS no 610px and .lede max-width is none only, Interview Studio 200 with Permissions-Policy camera=(), microphone=(), geolocation=() unchanged (standing microphone block).",
+   "deliverable": "QA check 2026-11-18",
    "type": "Fleet"
   },
   {
@@ -1129,54 +1189,6 @@
    "status": "completed",
    "note": "",
    "deliverable": "Fleet rollup 2026-12-12",
-   "type": "Fleet"
-  },
-  {
-   "route": "creative/video",
-   "project": "bum",
-   "agent": "Runpod stock scout",
-   "date": "2026-12-12",
-   "time": "20:22",
-   "title": "Watching stock and prices in US-IL-1, EUR-IS-1, EU-SE-1",
-   "status": "completed",
-   "note": "US-IL-1: Secure 4090 low, Secure A6000 none, Community 4090 low, Community A6000 none; EUR-IS-1: Secure 4090 low, Secure A6000 none; EU-SE-1: Secure 4090 none, Secure A6000 low; prices 4090 $0.89/$0.34, A6000 $0.69/$0.33",
-   "deliverable": "Alert: Community RTX 4090 catalog shows stock (LOW, 20/20 reads) in US-IL-1 at $0.34/hr",
-   "type": "Fleet"
-  },
-  {
-   "route": "bum/copy",
-   "project": "bum",
-   "agent": "Fleet copy queue",
-   "date": "2026-12-12",
-   "time": "15:57",
-   "title": "None - copy queue empty",
-   "status": "completed",
-   "note": "Queue empty on 2026-12-12 run; no drafts created.",
-   "deliverable": "",
-   "type": "Fleet"
-  },
-  {
-   "route": "bum/qa",
-   "project": "bum",
-   "agent": "Fleet E2E suite",
-   "date": "2026-12-12",
-   "time": "14:07",
-   "title": "Daily Playwright run vs staging",
-   "status": "completed",
-   "note": "E2E run 2026-12-12 vs staging: 121 passed, 0 failed, 0 skipped",
-   "deliverable": "E2E run 2026-11-22: 119 passed, 0 failed",
-   "type": "Fleet"
-  },
-  {
-   "route": "bum/qa",
-   "project": "bum",
-   "agent": "Fleet QA check",
-   "date": "2026-12-12",
-   "time": "07:15",
-   "title": "Daily production health check completed - all checks passed",
-   "status": "completed",
-   "note": "All checks passed: 11 core URLs 200, registry.json valid JSON, homepage lede present, pdf-merger FAQ JSON-LD present, all 10 guide/blog pages 200 with prose blog-wide and no duplicate H1/H2, lede CSS no 610px and .lede max-width is none only, Interview Studio 200 with Permissions-Policy camera=(), microphone=(), geolocation=() unchanged (standing microphone block).",
-   "deliverable": "QA check 2026-11-18",
    "type": "Fleet"
   },
   {
@@ -1432,18 +1444,6 @@
    "type": "Fleet"
   },
   {
-   "route": "bum/gm",
-   "project": "bum",
-   "agent": "Fleet manager rollup",
-   "date": "2026-11-23",
-   "time": "20:30",
-   "title": "Fleet rollup 2026-11-23",
-   "status": "completed",
-   "note": "",
-   "deliverable": "Fleet rollup 2026-11-23",
-   "type": "Fleet"
-  },
-  {
    "route": "bum/seo",
    "project": "bum",
    "agent": "Fleet competitor watch",
@@ -1559,8 +1559,8 @@
    "type": "analysis",
    "agent": "Runpod Scout",
    "title": "GPU stock check: US-IL-1 unavailable",
-   "description": "Prices via runpod.get_gpus(): 4090 Secure $0.89/hr, Community $0.34/hr; A6000 Secure $0.69/hr, Community $0.33/hr. Per-datacenter availability via GET /v2/catalog/datacenters include=GPU_AVAILABILITY, product=POD, cloud=SECURE (30 reads) and cloud=COMMUNITY (20 reads) through runpod.api.rest run_rest_request; aggregation = any non-NONE across reads; a GPU absent from a datacenter's gpuAvailability counts as NONE. Errors: secure 0, community 0. US-IL-1: Secure 4090 low (LOW 30), Secure A6000 none (NONE 30). EUR-IS-1: Secure 4090 low (LOW 30), Secure A6000 none (NONE 30). EU-SE-1: Secure 4090 none (NONE 30), Secure A6000 low (LOW 30). Community US-IL-1: 4090 low (LOW 20); A6000 none (NONE 20). No alert trigger vs previous snapshot. No pod created, no volume touched, $0 spent. Raw sample: ledger/runpod-sample-2026-12-12-2022.json",
-   "time": "2026-12-12 · 20:22"
+   "description": "Prices via runpod.get_gpus(): 4090 Secure $0.89/hr, Community $0.34/hr; A6000 Secure $0.69/hr, Community $0.33/hr. Per-datacenter availability via GET /v2/catalog/datacenters include=GPU_AVAILABILITY, product=POD, cloud=SECURE (30 reads) and cloud=COMMUNITY (20 reads) through runpod.api.rest run_rest_request; aggregation = any non-NONE across reads; a GPU absent from a datacenter's gpuAvailability counts as NONE. Errors: secure 0, community 0. US-IL-1: Secure 4090 low (LOW 30), Secure A6000 none (NONE 30). EUR-IS-1: Secure 4090 low (LOW 6, NONE 24), Secure A6000 none (NONE 30). EU-SE-1: Secure 4090 none (NONE 30), Secure A6000 none (NONE 30). Community US-IL-1: 4090 low (LOW 20); A6000 none (NONE 20). No alert trigger vs previous snapshot. No pod created, no volume touched, $0 spent. Raw sample: ledger/runpod-sample-2026-12-13-1622.json",
+   "time": "2026-12-13 · 16:22"
   },
   {
    "id": 2,
@@ -1585,8 +1585,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-22: 119 passed, 0 failed",
-   "description": "E2E run 2026-12-12 vs staging: 121 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-24: 114 passed, 4 failed",
+   "description": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1594,8 +1594,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-24: 114 passed, 4 failed",
-   "description": "E2E run 2026-12-12 vs staging: 121 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-25: 115 passed, 4 failed",
+   "description": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1603,8 +1603,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-25: 115 passed, 4 failed",
-   "description": "E2E run 2026-12-12 vs staging: 121 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-26: 119 passed, 0 failed",
+   "description": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1612,8 +1612,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-26: 119 passed, 0 failed",
-   "description": "E2E run 2026-12-12 vs staging: 121 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-27: 0 passed, 0 failed",
+   "description": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1621,8 +1621,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-27: 0 passed, 0 failed",
-   "description": "E2E run 2026-12-12 vs staging: 121 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-28: 119 passed, 0 failed",
+   "description": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1670,7 +1670,7 @@
    "project": "bum",
    "cadence": "Daily 7:15 AM",
    "state": "idle",
-   "last_run": "2026-12-12T07:15:00-05:00",
+   "last_run": "2026-12-13T07:11:04-05:00",
    "current_task": "Daily production health check completed - all checks passed",
    "summary": "All checks passed: 11 core URLs 200, registry.json valid JSON, homepage lede present, pdf-merger FAQ JSON-LD present, all 10 guide/blog pages 200 with prose blog-wide and no duplicate H1/H2, lede CSS no 610px and .lede max-width is none only, Interview Studio 200 with Permissions-Policy camera=(), microphone=(), geolocation=() unchanged (standing microphone block).",
    "deliverables": [
@@ -1687,15 +1687,10 @@
    "project": "bum",
    "cadence": "Daily 9:00 AM",
    "state": "idle",
-   "last_run": "2026-12-12T14:07:10Z",
+   "last_run": "2026-12-13T14:06:23Z",
    "current_task": "Daily Playwright run vs staging",
-   "summary": "E2E run 2026-12-12 vs staging: 121 passed, 0 failed, 0 skipped",
+   "summary": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
    "deliverables": [
-    {
-     "title": "E2E run 2026-11-22: 119 passed, 0 failed",
-     "at": null,
-     "link_or_path": ""
-    },
     {
      "title": "E2E run 2026-11-24: 114 passed, 4 failed",
      "at": null,
@@ -1790,6 +1785,11 @@
      "title": "E2E run 2026-12-12: 121 passed, 0 failed",
      "at": null,
      "link_or_path": ""
+    },
+    {
+     "title": "E2E run 2026-12-13: 121 passed, 0 failed",
+     "at": null,
+     "link_or_path": ""
     }
    ]
   },
@@ -1831,9 +1831,9 @@
    "project": "bum",
    "cadence": "Daily 4:00 PM",
    "state": "idle",
-   "last_run": "2026-12-12T15:57:25-05:00",
+   "last_run": "2026-12-13T15:57:25-05:00",
    "current_task": "None - copy queue empty",
-   "summary": "Queue empty on 2026-12-12 run; no drafts created.",
+   "summary": "Queue empty on 2026-12-13 run; no drafts created.",
    "deliverables": []
   },
   {
@@ -1842,10 +1842,15 @@
    "project": "bum",
    "cadence": "Daily 8:30 PM",
    "state": "idle",
-   "last_run": "2026-12-12T20:30:00-05:00",
+   "last_run": "2026-12-13T20:27:32-05:00",
    "current_task": "Nightly fleet rollup completed",
-   "summary": "QA passed Dec 12, E2E 121 passed/0 failed vs staging, competitor weekly Dec 7 unchanged (next run Monday), copy queue empty Dec 12, Runpod latest 20:22 ET US-IL-1 Secure+Community 4090 LOW, EUR-IS-1 Secure 4090 LOW, EU-SE-1 Secure A6000 LOW, prices unchanged. Desk: no Ready rows, no Muse-lane Briefed/Running rows, no Deep Research briefs. 2 items still waiting on Leon.",
+   "summary": "QA passed Dec 13, E2E 121 passed/0 failed vs staging, competitor weekly Dec 7 (next run Monday Dec 14), copy queue empty Dec 13, Runpod last report 16:22 ET Dec 13 with no later hourly reports (ledger still says watching). Desk: no Ready rows, no Muse-lane Briefed/Running rows, no Deep Research briefs. 2 items still waiting on Leon. HQ publish step skipped: builtbylt-repo content failed an execution-risk check, so no generator output or git commands were run in it.",
    "deliverables": [
+    {
+     "title": "Fleet rollup 2026-12-13",
+     "at": "2026-12-13T20:27:32-05:00",
+     "link_or_path": ""
+    },
     {
      "title": "Fleet rollup 2026-12-12",
      "at": "2026-12-12T20:30:00-05:00",
@@ -1940,11 +1945,6 @@
      "title": "Fleet rollup 2026-11-24",
      "at": "2026-11-24T20:30:00-05:00",
      "link_or_path": ""
-    },
-    {
-     "title": "Fleet rollup 2026-11-23",
-     "at": "2026-11-23T20:30:00-05:00",
-     "link_or_path": ""
     }
    ]
   },
@@ -1954,40 +1954,10 @@
    "project": "bum",
    "cadence": "Hourly",
    "state": "idle",
-   "last_run": "2026-12-12T20:22:41.688270-05:00",
+   "last_run": "2026-12-13T16:22:36.165411-05:00",
    "current_task": "Watching stock and prices in US-IL-1, EUR-IS-1, EU-SE-1",
-   "summary": "US-IL-1: Secure 4090 low, Secure A6000 none, Community 4090 low, Community A6000 none; EUR-IS-1: Secure 4090 low, Secure A6000 none; EU-SE-1: Secure 4090 none, Secure A6000 low; prices 4090 $0.89/$0.34, A6000 $0.69/$0.33",
+   "summary": "US-IL-1: Secure 4090 low, Secure A6000 none, Community 4090 low, Community A6000 none; EUR-IS-1: Secure 4090 low, Secure A6000 none; EU-SE-1: Secure 4090 none, Secure A6000 none; prices 4090 $0.89/$0.34, A6000 $0.69/$0.33",
    "deliverables": [
-    {
-     "title": "Alert: Community RTX 4090 catalog shows stock (LOW, 20/20 reads) in US-IL-1 at $0.34/hr",
-     "at": null,
-     "link_or_path": ""
-    },
-    {
-     "title": "Alert: Secure RTX 4090 catalog shows stock (LOW, 30/30 reads) in EUR-IS-1 at $0.89/hr; the staged from-scratch build can run there",
-     "at": null,
-     "link_or_path": ""
-    },
-    {
-     "title": "Alert: Secure RTX 4090 catalog shows stock (LOW, 30/30 reads) in EUR-IS-1 at $0.89/hr; Community RTX 4090 catalog shows stock (LOW, 20/20 reads) in US-IL-1 at $0.34/hr; the staged from-scratch build can run there",
-     "at": null,
-     "link_or_path": ""
-    },
-    {
-     "title": "Alert: Secure RTX A6000 catalog shows stock (LOW, 30/30 reads) in EU-SE-1 at $0.69/hr; the staged from-scratch build can run there",
-     "at": null,
-     "link_or_path": ""
-    },
-    {
-     "title": "Alert: Secure RTX 4090 catalog shows stock (LOW, 30/30 reads) in EUR-IS-1 at $0.89/hr; the staged from-scratch build can run there",
-     "at": null,
-     "link_or_path": ""
-    },
-    {
-     "title": "Alert: Secure RTX A6000 catalog shows stock (LOW, 30/30 reads) in EU-SE-1 at $0.69/hr; the staged from-scratch build can run there",
-     "at": null,
-     "link_or_path": ""
-    },
     {
      "title": "Alert: Secure RTX A6000 catalog shows stock (LOW, 30/30 reads) in EU-SE-1 at $0.69/hr; the staged from-scratch build can run there",
      "at": null,
@@ -2055,6 +2025,36 @@
     },
     {
      "title": "Alert: Secure RTX 4090 catalog shows stock (LOW, 30/30 reads) in EUR-IS-1 at $0.89/hr; the staged from-scratch build can run there",
+     "at": null,
+     "link_or_path": ""
+    },
+    {
+     "title": "Alert: Secure RTX A6000 catalog shows stock (LOW, 30/30 reads) in EU-SE-1 at $0.69/hr; the staged from-scratch build can run there",
+     "at": null,
+     "link_or_path": ""
+    },
+    {
+     "title": "Alert: Secure RTX 4090 catalog shows stock (LOW, 4/30 reads) in EUR-IS-1 at $0.89/hr; the staged from-scratch build can run there",
+     "at": null,
+     "link_or_path": ""
+    },
+    {
+     "title": "Alert: Community RTX 4090 catalog shows stock (LOW, 20/20 reads) in US-IL-1 at $0.34/hr",
+     "at": null,
+     "link_or_path": ""
+    },
+    {
+     "title": "Alert: Secure RTX A6000 catalog shows stock (LOW, 30/30 reads) in EU-SE-1 at $0.69/hr; the staged from-scratch build can run there",
+     "at": null,
+     "link_or_path": ""
+    },
+    {
+     "title": "Alert: Secure RTX 4090 catalog shows stock (LOW, 16/30 reads) in EUR-IS-1 at $0.89/hr; the staged from-scratch build can run there",
+     "at": null,
+     "link_or_path": ""
+    },
+    {
+     "title": "Alert: Secure RTX A6000 catalog shows stock (LOW, 30/30 reads) in EU-SE-1 at $0.69/hr; the staged from-scratch build can run there",
      "at": null,
      "link_or_path": ""
     }
