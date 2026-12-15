@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-14T01:28:15+00:00",
-  "generated_display": "Dec 14, 2026 · 01:28 AM UTC",
-  "today": "2026-12-14",
+  "generated_at": "2026-12-15T01:28:21+00:00",
+  "generated_display": "Dec 15, 2026 · 01:28 AM UTC",
+  "today": "2026-12-15",
   "fleet_launch": "2026-11-13",
   "version": "1.0"
  },
@@ -69,7 +69,7 @@
      "actions": 2,
      "tasks_24h": 0,
      "tasks_7d": 0,
-     "last": "Queue empty on 2026-12-13 run; no drafts created.",
+     "last": "Queue empty on 2026-12-14 run; no drafts created.",
      "quality": ""
     },
     {
@@ -105,7 +105,7 @@
      "actions": 5,
      "tasks_24h": 0,
      "tasks_7d": 0,
-     "last": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
+     "last": "E2E run 2026-12-14 vs staging: 119 passed, 2 failed, 0 skipped",
      "quality": ""
     },
     {
@@ -114,10 +114,10 @@
      "focus": "Keeps an eye on search rankings and on whether AI answers mention Bum Bum, and handles indexing requests and technical fixes during sprints",
      "state": "working",
      "label": "Runs when Leon asks · Competitor watch Mondays 9:00 AM",
-     "actions": 6,
-     "tasks_24h": 0,
+     "actions": 7,
+     "tasks_24h": 1,
      "tasks_7d": 1,
-     "last": "Changes: PDF24 December batch + Creator 11.36, and remove.bg shutdown executed Dec 1 (site now redirects to Canva); TinyWow, iLovePDF, Smallpdf, Sejda unchanged.",
+     "last": "Changes: PDF24 December batch expanded (updated Dec 11) with new Add header/footer tool and standalone PNG to JPG / JPG to PNG pages; TinyWow, iLovePDF, Smallpdf, Sejda, remove.bg unchanged.",
      "quality": ""
     }
    ]
@@ -976,8 +976,8 @@
    "leon_escalation": "Any agent failure, two agents disagreeing, or anything still waiting on Leon's approval when the rollup goes out.",
    "output": "The daily rollup: what the fleet and specialists did, what comes next, and anything flagged up",
    "route": "bum/gm",
-   "tasks_24h": 2,
-   "tasks_7d": 8
+   "tasks_24h": 0,
+   "tasks_7d": 7
   },
   {
    "project": "Leave It to Bum Bum",
@@ -1018,7 +1018,7 @@
    "leon_escalation": "When the indexing quota blocks a request, when a page drops out of the index, or when a fix needs Leon's signed-in Search Console session.",
    "output": "Audits, indexing follow-ups, and alternatives and hub pages",
    "route": "bum/seo",
-   "tasks_24h": 0,
+   "tasks_24h": 1,
    "tasks_7d": 1
   },
   {
@@ -1111,12 +1111,84 @@
    "route": "bum/gm",
    "project": "bum",
    "agent": "Fleet manager rollup",
-   "date": "2026-12-13",
-   "time": "20:27",
+   "date": "2026-12-14",
+   "time": "20:30",
    "title": "Nightly fleet rollup completed",
    "status": "completed",
-   "note": "QA passed Dec 13, E2E 121 passed/0 failed vs staging, competitor weekly Dec 7 (next run Monday Dec 14), copy queue empty Dec 13, Runpod last report 16:22 ET Dec 13 with no later hourly reports (ledger still says watching). Desk: no Ready rows, no Muse-lane Briefed/Running rows, no Deep Research briefs. 2 items still waiting on Leon. HQ publish step skipped: builtbylt-repo content failed an execution-risk check, so no generator output or git commands were run in it.",
-   "deliverable": "Fleet rollup 2026-12-13",
+   "note": "QA passed Dec 14, E2E failed Dec 14 (119 passed/2 failed, tool-count spec; fix pushed as 9223fec, staging deploy SCP timeout, rerun awaits Leon), competitor weekly Dec 14 found PDF24 December batch expanded, copy queue empty Dec 14, Runpod no report since Dec 13 16:22 ET (scout closed by Leon Dec 13; ledger still says watching). Desk: no Ready rows, no Muse-lane Briefed/Running rows, no Deep Research briefs; 2 Leon rows still Running. 3 items waiting on Leon. HQ publish skipped: builtbylt-repo content failed an execution-risk check, so no generator output or git commands were run in it.",
+   "deliverable": "Fleet rollup 2026-12-14",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/gm",
+   "project": "bum",
+   "agent": "Fleet manager rollup",
+   "date": "2026-12-14",
+   "time": "20:30",
+   "title": "Fleet rollup 2026-12-14",
+   "status": "completed",
+   "note": "",
+   "deliverable": "Fleet rollup 2026-12-14",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/copy",
+   "project": "bum",
+   "agent": "Fleet copy queue",
+   "date": "2026-12-14",
+   "time": "15:57",
+   "title": "None - copy queue empty",
+   "status": "completed",
+   "note": "Queue empty on 2026-12-14 run; no drafts created.",
+   "deliverable": "",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/qa",
+   "project": "bum",
+   "agent": "Fleet E2E suite",
+   "date": "2026-12-14",
+   "time": "14:06",
+   "title": "Daily Playwright run vs staging",
+   "status": "blocked",
+   "note": "E2E run 2026-12-14 vs staging: 119 passed, 2 failed, 0 skipped",
+   "deliverable": "E2E run 2026-11-25: 115 passed, 4 failed",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/seo",
+   "project": "bum",
+   "agent": "Fleet competitor watch",
+   "date": "2026-12-14",
+   "time": "09:00",
+   "title": "Weekly competitor diff — 2026-12-14 run complete, next run next Monday",
+   "status": "completed",
+   "note": "Changes: PDF24 December batch expanded (updated Dec 11) with new Add header/footer tool and standalone PNG to JPG / JPG to PNG pages; TinyWow, iLovePDF, Smallpdf, Sejda, remove.bg unchanged.",
+   "deliverable": "Competitor changes 2026-11-16",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/seo",
+   "project": "bum",
+   "agent": "Fleet competitor watch",
+   "date": "2026-12-14",
+   "time": "09:00",
+   "title": "Competitor changes 2026-12-14",
+   "status": "completed",
+   "note": "",
+   "deliverable": "Competitor changes 2026-12-14",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/qa",
+   "project": "bum",
+   "agent": "Fleet QA check",
+   "date": "2026-12-14",
+   "time": "07:11",
+   "title": "Daily production health check completed - all checks passed",
+   "status": "completed",
+   "note": "All checks passed: 11 core URLs 200, registry.json valid JSON, homepage lede present, pdf-merger FAQ JSON-LD present, all 10 guide/blog pages 200 with prose blog-wide and no duplicate H1/H2, lede CSS no 610px and .lede max-width is none only, Interview Studio 200 with Permissions-Policy camera=(), microphone=(), geolocation=() unchanged (standing microphone block).",
+   "deliverable": "QA check 2026-11-18",
    "type": "Fleet"
   },
   {
@@ -1141,42 +1213,6 @@
    "status": "completed",
    "note": "US-IL-1: Secure 4090 low, Secure A6000 none, Community 4090 low, Community A6000 none; EUR-IS-1: Secure 4090 low, Secure A6000 none; EU-SE-1: Secure 4090 none, Secure A6000 none; prices 4090 $0.89/$0.34, A6000 $0.69/$0.33",
    "deliverable": "Alert: Secure RTX A6000 catalog shows stock (LOW, 30/30 reads) in EU-SE-1 at $0.69/hr; the staged from-scratch build can run there",
-   "type": "Fleet"
-  },
-  {
-   "route": "bum/copy",
-   "project": "bum",
-   "agent": "Fleet copy queue",
-   "date": "2026-12-13",
-   "time": "15:57",
-   "title": "None - copy queue empty",
-   "status": "completed",
-   "note": "Queue empty on 2026-12-13 run; no drafts created.",
-   "deliverable": "",
-   "type": "Fleet"
-  },
-  {
-   "route": "bum/qa",
-   "project": "bum",
-   "agent": "Fleet E2E suite",
-   "date": "2026-12-13",
-   "time": "14:06",
-   "title": "Daily Playwright run vs staging",
-   "status": "completed",
-   "note": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
-   "deliverable": "E2E run 2026-11-24: 114 passed, 4 failed",
-   "type": "Fleet"
-  },
-  {
-   "route": "bum/qa",
-   "project": "bum",
-   "agent": "Fleet QA check",
-   "date": "2026-12-13",
-   "time": "07:11",
-   "title": "Daily production health check completed - all checks passed",
-   "status": "completed",
-   "note": "All checks passed: 11 core URLs 200, registry.json valid JSON, homepage lede present, pdf-merger FAQ JSON-LD present, all 10 guide/blog pages 200 with prose blog-wide and no duplicate H1/H2, lede CSS no 610px and .lede max-width is none only, Interview Studio 200 with Permissions-Policy camera=(), microphone=(), geolocation=() unchanged (standing microphone block).",
-   "deliverable": "QA check 2026-11-18",
    "type": "Fleet"
   },
   {
@@ -1249,18 +1285,6 @@
    "status": "completed",
    "note": "",
    "deliverable": "Fleet rollup 2026-12-07",
-   "type": "Fleet"
-  },
-  {
-   "route": "bum/seo",
-   "project": "bum",
-   "agent": "Fleet competitor watch",
-   "date": "2026-12-07",
-   "time": "09:00",
-   "title": "Weekly competitor diff — 2026-12-07 run complete, next run next Monday",
-   "status": "completed",
-   "note": "Changes: PDF24 December batch + Creator 11.36, and remove.bg shutdown executed Dec 1 (site now redirects to Canva); TinyWow, iLovePDF, Smallpdf, Sejda unchanged.",
-   "deliverable": "Competitor changes 2026-11-16",
    "type": "Fleet"
   },
   {
@@ -1432,18 +1456,6 @@
    "type": "Fleet"
   },
   {
-   "route": "bum/gm",
-   "project": "bum",
-   "agent": "Fleet manager rollup",
-   "date": "2026-11-24",
-   "time": "20:30",
-   "title": "Fleet rollup 2026-11-24",
-   "status": "completed",
-   "note": "",
-   "deliverable": "Fleet rollup 2026-11-24",
-   "type": "Fleet"
-  },
-  {
    "route": "bum/seo",
    "project": "bum",
    "agent": "Fleet competitor watch",
@@ -1585,8 +1597,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-24: 114 passed, 4 failed",
-   "description": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-25: 115 passed, 4 failed",
+   "description": "E2E run 2026-12-14 vs staging: 119 passed, 2 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1594,8 +1606,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-25: 115 passed, 4 failed",
-   "description": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-26: 119 passed, 0 failed",
+   "description": "E2E run 2026-12-14 vs staging: 119 passed, 2 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1603,8 +1615,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-26: 119 passed, 0 failed",
-   "description": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-27: 0 passed, 0 failed",
+   "description": "E2E run 2026-12-14 vs staging: 119 passed, 2 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1612,8 +1624,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-27: 0 passed, 0 failed",
-   "description": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-28: 119 passed, 0 failed",
+   "description": "E2E run 2026-12-14 vs staging: 119 passed, 2 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1621,8 +1633,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-28: 119 passed, 0 failed",
-   "description": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-29: 119 passed, 0 failed",
+   "description": "E2E run 2026-12-14 vs staging: 119 passed, 2 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1631,7 +1643,7 @@
    "type": "ship",
    "agent": "Fleet competitor watch",
    "title": "Competitor changes 2026-11-16",
-   "description": "Changes: PDF24 December batch + Creator 11.36, and remove.bg shutdown executed Dec 1 (site now redirects to Canva); TinyWow, iLovePDF, Smallpdf, Sejda unchanged.",
+   "description": "Changes: PDF24 December batch expanded (updated Dec 11) with new Add header/footer tool and standalone PNG to JPG / JPG to PNG pages; TinyWow, iLovePDF, Smallpdf, Sejda, remove.bg unchanged.",
    "time": "2026-11-16 · 09:00"
   },
   {
@@ -1640,7 +1652,7 @@
    "type": "ship",
    "agent": "Fleet competitor watch",
    "title": "Competitor changes 2026-11-23",
-   "description": "Changes: PDF24 December batch + Creator 11.36, and remove.bg shutdown executed Dec 1 (site now redirects to Canva); TinyWow, iLovePDF, Smallpdf, Sejda unchanged.",
+   "description": "Changes: PDF24 December batch expanded (updated Dec 11) with new Add header/footer tool and standalone PNG to JPG / JPG to PNG pages; TinyWow, iLovePDF, Smallpdf, Sejda, remove.bg unchanged.",
    "time": "2026-11-23 · 09:00"
   },
   {
@@ -1649,7 +1661,7 @@
    "type": "ship",
    "agent": "Fleet competitor watch",
    "title": "Competitor changes 2026-11-30",
-   "description": "Changes: PDF24 December batch + Creator 11.36, and remove.bg shutdown executed Dec 1 (site now redirects to Canva); TinyWow, iLovePDF, Smallpdf, Sejda unchanged.",
+   "description": "Changes: PDF24 December batch expanded (updated Dec 11) with new Add header/footer tool and standalone PNG to JPG / JPG to PNG pages; TinyWow, iLovePDF, Smallpdf, Sejda, remove.bg unchanged.",
    "time": "2026-11-30 · 09:00"
   },
   {
@@ -1658,11 +1670,18 @@
    "type": "ship",
    "agent": "Fleet competitor watch",
    "title": "Competitor changes 2026-12-07",
-   "description": "Changes: PDF24 December batch + Creator 11.36, and remove.bg shutdown executed Dec 1 (site now redirects to Canva); TinyWow, iLovePDF, Smallpdf, Sejda unchanged.",
+   "description": "Changes: PDF24 December batch expanded (updated Dec 11) with new Add header/footer tool and standalone PNG to JPG / JPG to PNG pages; TinyWow, iLovePDF, Smallpdf, Sejda, remove.bg unchanged.",
    "time": "2026-12-07 · 09:00"
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "id": "bum",
+   "severity": "block",
+   "title": "Fleet E2E suite needs attention",
+   "desc": "E2E run 2026-12-14 vs staging: 119 passed, 2 failed, 0 skipped"
+  }
+ ],
  "fleet": [
   {
    "key": "qa",
@@ -1670,7 +1689,7 @@
    "project": "bum",
    "cadence": "Daily 7:15 AM",
    "state": "idle",
-   "last_run": "2026-12-13T07:11:04-05:00",
+   "last_run": "2026-12-14T07:11:31-05:00",
    "current_task": "Daily production health check completed - all checks passed",
    "summary": "All checks passed: 11 core URLs 200, registry.json valid JSON, homepage lede present, pdf-merger FAQ JSON-LD present, all 10 guide/blog pages 200 with prose blog-wide and no duplicate H1/H2, lede CSS no 610px and .lede max-width is none only, Interview Studio 200 with Permissions-Policy camera=(), microphone=(), geolocation=() unchanged (standing microphone block).",
    "deliverables": [
@@ -1686,16 +1705,11 @@
    "name": "Fleet E2E suite",
    "project": "bum",
    "cadence": "Daily 9:00 AM",
-   "state": "idle",
-   "last_run": "2026-12-13T14:06:23Z",
+   "state": "failed",
+   "last_run": "2026-12-14T14:06:19Z",
    "current_task": "Daily Playwright run vs staging",
-   "summary": "E2E run 2026-12-13 vs staging: 121 passed, 0 failed, 0 skipped",
+   "summary": "E2E run 2026-12-14 vs staging: 119 passed, 2 failed, 0 skipped",
    "deliverables": [
-    {
-     "title": "E2E run 2026-11-24: 114 passed, 4 failed",
-     "at": null,
-     "link_or_path": ""
-    },
     {
      "title": "E2E run 2026-11-25: 115 passed, 4 failed",
      "at": null,
@@ -1790,6 +1804,11 @@
      "title": "E2E run 2026-12-13: 121 passed, 0 failed",
      "at": null,
      "link_or_path": ""
+    },
+    {
+     "title": "E2E run 2026-12-14: 119 passed, 2 failed",
+     "at": null,
+     "link_or_path": ""
     }
    ]
   },
@@ -1799,9 +1818,9 @@
    "project": "bum",
    "cadence": "Mondays 9:00 AM",
    "state": "idle",
-   "last_run": "2026-12-07T09:00:00-05:00",
-   "current_task": "Weekly competitor diff — 2026-12-07 run complete, next run next Monday",
-   "summary": "Changes: PDF24 December batch + Creator 11.36, and remove.bg shutdown executed Dec 1 (site now redirects to Canva); TinyWow, iLovePDF, Smallpdf, Sejda unchanged.",
+   "last_run": "2026-12-14T09:00:00-05:00",
+   "current_task": "Weekly competitor diff — 2026-12-14 run complete, next run next Monday",
+   "summary": "Changes: PDF24 December batch expanded (updated Dec 11) with new Add header/footer tool and standalone PNG to JPG / JPG to PNG pages; TinyWow, iLovePDF, Smallpdf, Sejda, remove.bg unchanged.",
    "deliverables": [
     {
      "title": "Competitor changes 2026-11-16",
@@ -1822,6 +1841,11 @@
      "title": "Competitor changes 2026-12-07",
      "at": "2026-12-07T09:00:00-05:00",
      "link_or_path": ""
+    },
+    {
+     "title": "Competitor changes 2026-12-14",
+     "at": "2026-12-14T09:00:00-05:00",
+     "link_or_path": ""
     }
    ]
   },
@@ -1831,9 +1855,9 @@
    "project": "bum",
    "cadence": "Daily 4:00 PM",
    "state": "idle",
-   "last_run": "2026-12-13T15:57:25-05:00",
+   "last_run": "2026-12-14T15:57:36-05:00",
    "current_task": "None - copy queue empty",
-   "summary": "Queue empty on 2026-12-13 run; no drafts created.",
+   "summary": "Queue empty on 2026-12-14 run; no drafts created.",
    "deliverables": []
   },
   {
@@ -1842,10 +1866,15 @@
    "project": "bum",
    "cadence": "Daily 8:30 PM",
    "state": "idle",
-   "last_run": "2026-12-13T20:27:32-05:00",
+   "last_run": "2026-12-14T20:30:00-05:00",
    "current_task": "Nightly fleet rollup completed",
-   "summary": "QA passed Dec 13, E2E 121 passed/0 failed vs staging, competitor weekly Dec 7 (next run Monday Dec 14), copy queue empty Dec 13, Runpod last report 16:22 ET Dec 13 with no later hourly reports (ledger still says watching). Desk: no Ready rows, no Muse-lane Briefed/Running rows, no Deep Research briefs. 2 items still waiting on Leon. HQ publish step skipped: builtbylt-repo content failed an execution-risk check, so no generator output or git commands were run in it.",
+   "summary": "QA passed Dec 14, E2E failed Dec 14 (119 passed/2 failed, tool-count spec; fix pushed as 9223fec, staging deploy SCP timeout, rerun awaits Leon), competitor weekly Dec 14 found PDF24 December batch expanded, copy queue empty Dec 14, Runpod no report since Dec 13 16:22 ET (scout closed by Leon Dec 13; ledger still says watching). Desk: no Ready rows, no Muse-lane Briefed/Running rows, no Deep Research briefs; 2 Leon rows still Running. 3 items waiting on Leon. HQ publish skipped: builtbylt-repo content failed an execution-risk check, so no generator output or git commands were run in it.",
    "deliverables": [
+    {
+     "title": "Fleet rollup 2026-12-14",
+     "at": "2026-12-14T20:30:00-05:00",
+     "link_or_path": ""
+    },
     {
      "title": "Fleet rollup 2026-12-13",
      "at": "2026-12-13T20:27:32-05:00",
@@ -1939,11 +1968,6 @@
     {
      "title": "Fleet rollup 2026-11-25",
      "at": "2026-11-25T20:30:00-05:00",
-     "link_or_path": ""
-    },
-    {
-     "title": "Fleet rollup 2026-11-24",
-     "at": "2026-11-24T20:30:00-05:00",
      "link_or_path": ""
     }
    ]
@@ -2073,6 +2097,12 @@
    "detail": "Exploration brief sits with Leon on the desk, due Nov 27.",
    "since": "2026-11-19",
    "source": "Muse · Fleet manager desk row"
+  },
+  {
+   "title": "Bum Bum staging deploy rerun decision",
+   "detail": "E2E tool-count fix is pushed; staging deploy timed out copying files, rerun awaits Leon's choice.",
+   "since": "2026-12-14",
+   "source": "Muse · E2E agent"
   }
  ]
 }
