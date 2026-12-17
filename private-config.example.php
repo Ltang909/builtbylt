@@ -41,5 +41,20 @@ return [
         'https://quartermaster.studio',
         'https://builtbylt.com',
     ],
+    // Quartermaster server-side Google Ads conversions (api/google-ads-conversion.php).
+    // Data Manager API events:ingest feeding the existing webpage actions as an
+    // additional source, deduped vs the browser tag by transaction id.
+    // Fill oauth_client_id/secret from the downloaded Desktop client JSON
+    // (Google Cloud project quartermaster-ads), oauth_refresh_token from
+    // scripts/google-ads-refresh-token.py run as leon@quartermaster.studio.
+    // Leave any value empty to keep uploads inert. validate_only=true dry-runs.
+    'google_ads' => [
+        'customer_id' => '7730920409',
+        'oauth_client_id' => '',
+        'oauth_client_secret' => '',
+        'oauth_refresh_token' => '',
+        'contact_action_id' => '7949459241',
+        'waitlist_action_id' => '7949513012',
+        'validate_only' => false,
+    ],
 ];
-

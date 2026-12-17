@@ -1,6 +1,8 @@
 <?php
 declare(strict_types=1);
 
+require_once __DIR__ . '/google-ads-conversion.php';
+
 /**
  * Attio relay for the quartermaster.studio contact form.
  *
@@ -253,6 +255,7 @@ if ($ok) {
         'name'    => $payload['name'],
         'company' => $payload['company'],
     ]);
+    qm_ads_upload_conversion('contact', $data, $payload['email']);
 }
 http_response_code($ok ? 200 : 502);
 echo json_encode(['ok' => $ok, 'attio_status' => $code, 'error' => $ok ? null : ($err !== '' ? 'forward_failed' : 'attio_rejected')]);
