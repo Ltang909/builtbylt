@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T20:27:16-05:00",
-  "generated_display": "Dec 15, 2026 · 08:27 PM EST",
-  "today": "2026-12-15",
+  "generated_at": "2026-12-16T20:27:24-05:00",
+  "generated_display": "Dec 16, 2026 · 08:27 PM EST",
+  "today": "2026-12-16",
   "fleet_launch": "2026-11-13",
   "version": "1.0"
  },
@@ -69,7 +69,7 @@
      "actions": 2,
      "tasks_24h": 0,
      "tasks_7d": 0,
-     "last": "Queue empty on 2026-12-15 run; no drafts created.",
+     "last": "Queue empty on 2026-12-16 run; no drafts created.",
      "quality": ""
     },
     {
@@ -105,7 +105,7 @@
      "actions": 5,
      "tasks_24h": 0,
      "tasks_7d": 0,
-     "last": "E2E run 2026-12-15 vs staging: 122 passed, 0 failed, 0 skipped",
+     "last": "E2E run 2026-12-16 vs staging: 122 passed, 0 failed, 0 skipped",
      "quality": ""
     },
     {
@@ -1111,12 +1111,60 @@
    "route": "bum/gm",
    "project": "bum",
    "agent": "Fleet manager rollup",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "time": "20:30",
    "title": "Nightly fleet rollup completed",
    "status": "completed",
-   "note": "QA passed Dec 15, E2E passed Dec 15 (122 passed/0 failed vs staging; Dec 14 tool-count fix now through, staging rerun decision dropped), competitor weekly last ran Dec 14 (PDF24 December batch), copy queue empty Dec 15, Runpod no report since Dec 13 16:22 ET (scout closed by Leon Dec 13; ledger still says watching). Desk: no Ready rows, no Muse-lane or covered ChatGPT-lane Briefed/Running rows; 2 Leon rows still Running. 2 items waiting on Leon.",
-   "deliverable": "Fleet rollup 2026-12-15",
+   "note": "QA passed Dec 16, E2E passed Dec 16 (122 passed/0 failed vs staging), competitor weekly last ran Dec 14 (PDF24 December batch), copy queue empty Dec 16, Runpod no report since Dec 13 16:22 ET (scout closed by Leon Dec 13; ledger still says watching). Desk: no Ready rows, no Muse-lane or covered ChatGPT-lane Briefed/Running rows; 2 Leon rows still Running. 2 items waiting on Leon.",
+   "deliverable": "Fleet rollup 2026-12-16",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/gm",
+   "project": "bum",
+   "agent": "Fleet manager rollup",
+   "date": "2026-12-16",
+   "time": "20:30",
+   "title": "Fleet rollup 2026-12-16",
+   "status": "completed",
+   "note": "",
+   "deliverable": "Fleet rollup 2026-12-16",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/copy",
+   "project": "bum",
+   "agent": "Fleet copy queue",
+   "date": "2026-12-16",
+   "time": "15:57",
+   "title": "None - copy queue empty",
+   "status": "completed",
+   "note": "Queue empty on 2026-12-16 run; no drafts created.",
+   "deliverable": "",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/qa",
+   "project": "bum",
+   "agent": "Fleet E2E suite",
+   "date": "2026-12-16",
+   "time": "14:06",
+   "title": "Daily Playwright run vs staging",
+   "status": "completed",
+   "note": "E2E run 2026-12-16 vs staging: 122 passed, 0 failed, 0 skipped",
+   "deliverable": "E2E run 2026-11-27: 0 passed, 0 failed",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/qa",
+   "project": "bum",
+   "agent": "Fleet QA check",
+   "date": "2026-12-16",
+   "time": "07:10",
+   "title": "Daily production health check completed - all checks passed",
+   "status": "completed",
+   "note": "All checks passed: 11 core URLs 200, registry.json valid JSON, homepage lede present, pdf-merger FAQ JSON-LD present, all 10 guide/blog pages 200 with prose blog-wide and no duplicate H1/H2, lede CSS no 610px and .lede max-width is none only, Interview Studio 200 with Permissions-Policy camera=(), microphone=(), geolocation=() unchanged (standing microphone block).",
+   "deliverable": "QA check 2026-11-18",
    "type": "Fleet"
   },
   {
@@ -1129,42 +1177,6 @@
    "status": "completed",
    "note": "",
    "deliverable": "Fleet rollup 2026-12-15",
-   "type": "Fleet"
-  },
-  {
-   "route": "bum/copy",
-   "project": "bum",
-   "agent": "Fleet copy queue",
-   "date": "2026-12-15",
-   "time": "15:57",
-   "title": "None - copy queue empty",
-   "status": "completed",
-   "note": "Queue empty on 2026-12-15 run; no drafts created.",
-   "deliverable": "",
-   "type": "Fleet"
-  },
-  {
-   "route": "bum/qa",
-   "project": "bum",
-   "agent": "Fleet E2E suite",
-   "date": "2026-12-15",
-   "time": "14:09",
-   "title": "Daily Playwright run vs staging",
-   "status": "completed",
-   "note": "E2E run 2026-12-15 vs staging: 122 passed, 0 failed, 0 skipped",
-   "deliverable": "E2E run 2026-11-26: 119 passed, 0 failed",
-   "type": "Fleet"
-  },
-  {
-   "route": "bum/qa",
-   "project": "bum",
-   "agent": "Fleet QA check",
-   "date": "2026-12-15",
-   "time": "07:11",
-   "title": "Daily production health check completed - all checks passed",
-   "status": "completed",
-   "note": "All checks passed: 11 core URLs 200, registry.json valid JSON, homepage lede present, pdf-merger FAQ JSON-LD present, all 10 guide/blog pages 200 with prose blog-wide and no duplicate H1/H2, lede CSS no 610px and .lede max-width is none only, Interview Studio 200 with Permissions-Policy camera=(), microphone=(), geolocation=() unchanged (standing microphone block).",
-   "deliverable": "QA check 2026-11-18",
    "type": "Fleet"
   },
   {
@@ -1444,18 +1456,6 @@
    "type": "Fleet"
   },
   {
-   "route": "bum/gm",
-   "project": "bum",
-   "agent": "Fleet manager rollup",
-   "date": "2026-11-26",
-   "time": "20:30",
-   "title": "Fleet rollup 2026-11-26",
-   "status": "completed",
-   "note": "",
-   "deliverable": "Fleet rollup 2026-11-26",
-   "type": "Fleet"
-  },
-  {
    "route": "bum/seo",
    "project": "bum",
    "agent": "Fleet competitor watch",
@@ -1597,8 +1597,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-26: 119 passed, 0 failed",
-   "description": "E2E run 2026-12-15 vs staging: 122 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-27: 0 passed, 0 failed",
+   "description": "E2E run 2026-12-16 vs staging: 122 passed, 0 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1606,8 +1606,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-27: 0 passed, 0 failed",
-   "description": "E2E run 2026-12-15 vs staging: 122 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-28: 119 passed, 0 failed",
+   "description": "E2E run 2026-12-16 vs staging: 122 passed, 0 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1615,8 +1615,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-28: 119 passed, 0 failed",
-   "description": "E2E run 2026-12-15 vs staging: 122 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-29: 119 passed, 0 failed",
+   "description": "E2E run 2026-12-16 vs staging: 122 passed, 0 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1624,8 +1624,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-29: 119 passed, 0 failed",
-   "description": "E2E run 2026-12-15 vs staging: 122 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-11-30: 117 passed, 2 failed",
+   "description": "E2E run 2026-12-16 vs staging: 122 passed, 0 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1633,8 +1633,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-11-30: 117 passed, 2 failed",
-   "description": "E2E run 2026-12-15 vs staging: 122 passed, 0 failed, 0 skipped",
+   "title": "E2E run 2026-12-01: 121 passed, 0 failed",
+   "description": "E2E run 2026-12-16 vs staging: 122 passed, 0 failed, 0 skipped",
    "time": ""
   },
   {
@@ -1682,7 +1682,7 @@
    "project": "bum",
    "cadence": "Daily 7:15 AM",
    "state": "idle",
-   "last_run": "2026-12-15T07:11:03.441276-05:00",
+   "last_run": "2026-12-16T07:10:41-05:00",
    "current_task": "Daily production health check completed - all checks passed",
    "summary": "All checks passed: 11 core URLs 200, registry.json valid JSON, homepage lede present, pdf-merger FAQ JSON-LD present, all 10 guide/blog pages 200 with prose blog-wide and no duplicate H1/H2, lede CSS no 610px and .lede max-width is none only, Interview Studio 200 with Permissions-Policy camera=(), microphone=(), geolocation=() unchanged (standing microphone block).",
    "deliverables": [
@@ -1699,15 +1699,10 @@
    "project": "bum",
    "cadence": "Daily 9:00 AM",
    "state": "idle",
-   "last_run": "2026-12-15T14:09:01Z",
+   "last_run": "2026-12-16T14:06:12Z",
    "current_task": "Daily Playwright run vs staging",
-   "summary": "E2E run 2026-12-15 vs staging: 122 passed, 0 failed, 0 skipped",
+   "summary": "E2E run 2026-12-16 vs staging: 122 passed, 0 failed, 0 skipped",
    "deliverables": [
-    {
-     "title": "E2E run 2026-11-26: 119 passed, 0 failed",
-     "at": null,
-     "link_or_path": ""
-    },
     {
      "title": "E2E run 2026-11-27: 0 passed, 0 failed",
      "at": null,
@@ -1802,6 +1797,11 @@
      "title": "E2E run 2026-12-15: 122 passed, 0 failed",
      "at": null,
      "link_or_path": ""
+    },
+    {
+     "title": "E2E run 2026-12-16: 122 passed, 0 failed",
+     "at": null,
+     "link_or_path": ""
     }
    ]
   },
@@ -1848,9 +1848,9 @@
    "project": "bum",
    "cadence": "Daily 4:00 PM",
    "state": "idle",
-   "last_run": "2026-12-15T15:57:32-05:00",
+   "last_run": "2026-12-16T15:57:32-05:00",
    "current_task": "None - copy queue empty",
-   "summary": "Queue empty on 2026-12-15 run; no drafts created.",
+   "summary": "Queue empty on 2026-12-16 run; no drafts created.",
    "deliverables": []
   },
   {
@@ -1859,10 +1859,15 @@
    "project": "bum",
    "cadence": "Daily 8:30 PM",
    "state": "idle",
-   "last_run": "2026-12-15T20:30:00-05:00",
+   "last_run": "2026-12-16T20:30:00-05:00",
    "current_task": "Nightly fleet rollup completed",
-   "summary": "QA passed Dec 15, E2E passed Dec 15 (122 passed/0 failed vs staging; Dec 14 tool-count fix now through, staging rerun decision dropped), competitor weekly last ran Dec 14 (PDF24 December batch), copy queue empty Dec 15, Runpod no report since Dec 13 16:22 ET (scout closed by Leon Dec 13; ledger still says watching). Desk: no Ready rows, no Muse-lane or covered ChatGPT-lane Briefed/Running rows; 2 Leon rows still Running. 2 items waiting on Leon.",
+   "summary": "QA passed Dec 16, E2E passed Dec 16 (122 passed/0 failed vs staging), competitor weekly last ran Dec 14 (PDF24 December batch), copy queue empty Dec 16, Runpod no report since Dec 13 16:22 ET (scout closed by Leon Dec 13; ledger still says watching). Desk: no Ready rows, no Muse-lane or covered ChatGPT-lane Briefed/Running rows; 2 Leon rows still Running. 2 items waiting on Leon.",
    "deliverables": [
+    {
+     "title": "Fleet rollup 2026-12-16",
+     "at": "2026-12-16T20:30:00-05:00",
+     "link_or_path": ""
+    },
     {
      "title": "Fleet rollup 2026-12-15",
      "at": "2026-12-15T20:30:00-05:00",
@@ -1956,11 +1961,6 @@
     {
      "title": "Fleet rollup 2026-11-27",
      "at": "2026-11-27T20:30:00-05:00",
-     "link_or_path": ""
-    },
-    {
-     "title": "Fleet rollup 2026-11-26",
-     "at": "2026-11-26T20:30:00-05:00",
      "link_or_path": ""
     }
    ]
