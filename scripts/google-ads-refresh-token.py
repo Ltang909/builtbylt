@@ -22,7 +22,7 @@ import threading
 import urllib.parse
 import urllib.request
 import webbrowser
-from http.server import BaseHTTPRequestHandler, HTTPServer
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
 SCOPES = (
     "https://www.googleapis.com/auth/datamanager "
@@ -35,8 +35,12 @@ result = {}
 class Handler(BaseHTTPRequestHandler):
     def do_GET(self):
         query = urllib.parse.parse_qs(urllib.parse.urlparse(self.path).query)
-        result["code"] = query.get("code", [None])[0]
-        result["error"] = query.get("error", [None])[0]
+        # Only record real OAuth responses. Chrome's favicon request
+        # otherwise overwrites the code with None.
+        if query.get("code"):
+            result["code"] = query["code"][0]
+        if query.get("error"):
+            result["error"] = query["error"][0]
         self.send_response(200)
         self.send_header("Content-Type", "text/html")
         self.end_headers()
@@ -51,7 +55,7 @@ def main():
         sys.exit(__doc__)
     with open(sys.argv[1]) as f:
         client = json.load(f)["installed"]
-    server = HTTPServer(("127.0.0.1", 0), Handler)
+    server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
     redirect_uri = f"http://127.0.0.1:{server.server_port}/"
     auth_url = "https://accounts.google.com/o/oauth2/v2/auth?" + urllib.parse.urlencode({
         "client_id": client["client_id"],
@@ -64,14 +68,18 @@ def main():
     })
     print("Opening Google consent. Sign in as leon@quartermaster.studio and approve.")
     print("If the browser does not open, paste this URL manually:\n" + auth_url)
+    # Start listening BEFORE opening the browser so the redirect
+    # can never arrive before the server is ready.
+    threading.Thread(target=server.serve_forever, daemon=True).start()
+    print(f"Listening on {redirect_uri} for the Google redirect...")
     webbrowser.open(auth_url)
-    threading.Thread(target=server.handle_request, daemon=True).start()
-    # handle_request runs in the thread; wait for it via a second call guard
     import time
-    for _ in range(600):
-        if result:
+    for _ in range(1800):
+        if result.get("code") or result.get("error"):
             break
         time.sleep(0.5)
+    print("Code received. Exchanging for refresh token...")
+    server.shutdown()
     if not result.get("code"):
         sys.exit(f"No authorization code received (error={result.get('error')}).")
     data = urllib.parse.urlencode({
