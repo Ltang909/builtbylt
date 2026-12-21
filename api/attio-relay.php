@@ -242,6 +242,7 @@ if ($ok) {
         ['Guests', $guestsDisplay],
         ['Plan', $payload['plan_type']],
         ['Product', $payload['product']],
+        ['Notes', $payload['message']],
     ]);
     rl_posthog_capture($payload['email'], [
         'form'        => 'contact',
