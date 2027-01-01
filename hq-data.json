@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated_at": "2026-12-30T20:27:33-05:00",
-  "generated_display": "Dec 30, 2026 · 08:27 PM EST",
-  "today": "2026-12-30",
+  "generated_at": "2026-12-31T20:27:41-05:00",
+  "generated_display": "Dec 31, 2026 · 08:27 PM EST",
+  "today": "2026-12-31",
   "fleet_launch": "2026-11-13",
   "version": "1.0"
  },
@@ -69,7 +69,7 @@
      "actions": 2,
      "tasks_24h": 0,
      "tasks_7d": 0,
-     "last": "Queue empty on 2026-12-30 run; no drafts created.",
+     "last": "Queue empty on 2026-12-31 run; no drafts created.",
      "quality": ""
     },
     {
@@ -105,7 +105,7 @@
      "actions": 5,
      "tasks_24h": 0,
      "tasks_7d": 0,
-     "last": "E2E run 2026-12-30 vs staging: 133 passed, 0 failed, 0 skipped (smoke + smoke-mobile + weekly)",
+     "last": "E2E run 2026-12-31 vs staging: 131 passed, 2 failed, 0 skipped (smoke + smoke-mobile + weekly)",
      "quality": ""
     },
     {
@@ -1111,12 +1111,60 @@
    "route": "bum/gm",
    "project": "bum",
    "agent": "Fleet manager rollup",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "time": "20:30",
    "title": "Nightly fleet rollup completed",
    "status": "completed",
-   "note": "Dec 30: QA passed (21 URLs 200), E2E 133 passed/0 failed vs staging, competitor last ran Dec 28 (PDF24 expanded Dec 26, others unchanged), copy queue empty, analytics last digest Dec 29 (48 pageviews, 0 signups/completions), Runpod no report since Dec 13 (scout closed by Leon). Desk: 0 Ready, 0 Briefed/Running, all 37 rows Filed, nothing waiting on Leon.",
-   "deliverable": "Fleet rollup 2026-12-30",
+   "note": "Dec 31: QA passed (21 URLs 200), E2E ledger failed 131 passed/2 failed vs staging (stale registry 51 vs 73 tools after batch 2; fix already pushed and spec reran green Dec 31, staging deploy timed out on test-only commit), competitor last ran Dec 28 (PDF24 expanded Dec 26, others unchanged), copy queue empty, analytics last digest Dec 29 (48 pageviews, 0 signups/completions), events-GM idle Dec 31 (no new top-tier signals), Runpod no report since Dec 13 (scout closed by Leon). Desk: 0 Ready, 0 Briefed/Running, all 37 rows Filed, nothing waiting on Leon.",
+   "deliverable": "Fleet rollup 2026-12-31",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/gm",
+   "project": "bum",
+   "agent": "Fleet manager rollup",
+   "date": "2026-12-31",
+   "time": "20:30",
+   "title": "Fleet rollup 2026-12-31",
+   "status": "completed",
+   "note": "",
+   "deliverable": "Fleet rollup 2026-12-31",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/copy",
+   "project": "bum",
+   "agent": "Fleet copy queue",
+   "date": "2026-12-31",
+   "time": "15:57",
+   "title": "None - copy queue empty",
+   "status": "completed",
+   "note": "Queue empty on 2026-12-31 run; no drafts created.",
+   "deliverable": "",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/qa",
+   "project": "bum",
+   "agent": "Fleet E2E suite",
+   "date": "2026-12-31",
+   "time": "14:09",
+   "title": "Daily Playwright run vs staging",
+   "status": "blocked",
+   "note": "E2E run 2026-12-31 vs staging: 131 passed, 2 failed, 0 skipped (smoke + smoke-mobile + weekly)",
+   "deliverable": "E2E run 2026-12-13: 121 passed, 0 failed",
+   "type": "Fleet"
+  },
+  {
+   "route": "bum/qa",
+   "project": "bum",
+   "agent": "Fleet QA check",
+   "date": "2026-12-31",
+   "time": "07:15",
+   "title": "Daily production health check completed - all checks passed",
+   "status": "completed",
+   "note": "All checks passed: 21 URLs 200 (11 core + 10 guide/blog), registry.json valid JSON, homepage lede present, pdf-merger FAQ JSON-LD present, all 10 guide/blog pages 200 with prose blog-wide and no duplicate H1/H2, lede CSS no 610px and .lede max-width is none only, Interview Studio 200 with Permissions-Policy camera=(), microphone=(), geolocation=() unchanged (standing microphone block).",
+   "deliverable": "QA check 2026-11-18",
    "type": "Fleet"
   },
   {
@@ -1129,42 +1177,6 @@
    "status": "completed",
    "note": "",
    "deliverable": "Fleet rollup 2026-12-30",
-   "type": "Fleet"
-  },
-  {
-   "route": "bum/copy",
-   "project": "bum",
-   "agent": "Fleet copy queue",
-   "date": "2026-12-30",
-   "time": "15:57",
-   "title": "None - copy queue empty",
-   "status": "completed",
-   "note": "Queue empty on 2026-12-30 run; no drafts created.",
-   "deliverable": "",
-   "type": "Fleet"
-  },
-  {
-   "route": "bum/qa",
-   "project": "bum",
-   "agent": "Fleet E2E suite",
-   "date": "2026-12-30",
-   "time": "14:07",
-   "title": "Daily Playwright run vs staging",
-   "status": "completed",
-   "note": "E2E run 2026-12-30 vs staging: 133 passed, 0 failed, 0 skipped (smoke + smoke-mobile + weekly)",
-   "deliverable": "E2E run 2026-12-12: 121 passed, 0 failed",
-   "type": "Fleet"
-  },
-  {
-   "route": "bum/qa",
-   "project": "bum",
-   "agent": "Fleet QA check",
-   "date": "2026-12-30",
-   "time": "07:15",
-   "title": "Daily production health check completed - all checks passed",
-   "status": "completed",
-   "note": "All checks passed: 21 URLs 200 (11 core + 10 guide/blog), registry.json valid JSON, homepage lede present, pdf-merger FAQ JSON-LD present, all 10 guide/blog pages 200 with prose blog-wide and no duplicate H1/H2, lede CSS no 610px and .lede max-width is none only, Interview Studio 200 with Permissions-Policy camera=(), microphone=(), geolocation=() unchanged (standing microphone block).",
-   "deliverable": "QA check 2026-11-18",
    "type": "Fleet"
   },
   {
@@ -1444,18 +1456,6 @@
    "type": "Fleet"
   },
   {
-   "route": "bum/gm",
-   "project": "bum",
-   "agent": "Fleet manager rollup",
-   "date": "2026-12-11",
-   "time": "20:30",
-   "title": "Fleet rollup 2026-12-11",
-   "status": "completed",
-   "note": "",
-   "deliverable": "Fleet rollup 2026-12-11",
-   "type": "Fleet"
-  },
-  {
    "route": "bum/seo",
    "project": "bum",
    "agent": "Fleet competitor watch",
@@ -1621,8 +1621,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-12-12: 121 passed, 0 failed",
-   "description": "E2E run 2026-12-30 vs staging: 133 passed, 0 failed, 0 skipped (smoke + smoke-mobile + weekly)",
+   "title": "E2E run 2026-12-13: 121 passed, 0 failed",
+   "description": "E2E run 2026-12-31 vs staging: 131 passed, 2 failed, 0 skipped (smoke + smoke-mobile + weekly)",
    "time": ""
   },
   {
@@ -1630,8 +1630,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-12-13: 121 passed, 0 failed",
-   "description": "E2E run 2026-12-30 vs staging: 133 passed, 0 failed, 0 skipped (smoke + smoke-mobile + weekly)",
+   "title": "E2E run 2026-12-14: 119 passed, 2 failed",
+   "description": "E2E run 2026-12-31 vs staging: 131 passed, 2 failed, 0 skipped (smoke + smoke-mobile + weekly)",
    "time": ""
   },
   {
@@ -1639,8 +1639,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-12-14: 119 passed, 2 failed",
-   "description": "E2E run 2026-12-30 vs staging: 133 passed, 0 failed, 0 skipped (smoke + smoke-mobile + weekly)",
+   "title": "E2E run 2026-12-15: 122 passed, 0 failed",
+   "description": "E2E run 2026-12-31 vs staging: 131 passed, 2 failed, 0 skipped (smoke + smoke-mobile + weekly)",
    "time": ""
   },
   {
@@ -1648,8 +1648,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-12-15: 122 passed, 0 failed",
-   "description": "E2E run 2026-12-30 vs staging: 133 passed, 0 failed, 0 skipped (smoke + smoke-mobile + weekly)",
+   "title": "E2E run 2026-12-16: 122 passed, 0 failed",
+   "description": "E2E run 2026-12-31 vs staging: 131 passed, 2 failed, 0 skipped (smoke + smoke-mobile + weekly)",
    "time": ""
   },
   {
@@ -1657,8 +1657,8 @@
    "project": "bum",
    "type": "ship",
    "agent": "Fleet E2E suite",
-   "title": "E2E run 2026-12-16: 122 passed, 0 failed",
-   "description": "E2E run 2026-12-30 vs staging: 133 passed, 0 failed, 0 skipped (smoke + smoke-mobile + weekly)",
+   "title": "E2E run 2026-12-17: 121 passed, 1 failed",
+   "description": "E2E run 2026-12-31 vs staging: 131 passed, 2 failed, 0 skipped (smoke + smoke-mobile + weekly)",
    "time": ""
   },
   {
@@ -1698,7 +1698,14 @@
    "time": "2026-12-07 · 09:00"
   }
  ],
- "alerts": [],
+ "alerts": [
+  {
+   "id": "bum",
+   "severity": "block",
+   "title": "Fleet E2E suite needs attention",
+   "desc": "E2E run 2026-12-31 vs staging: 131 passed, 2 failed, 0 skipped (smoke + smoke-mobile + weekly)"
+  }
+ ],
  "fleet": [
   {
    "key": "qa",
@@ -1706,7 +1713,7 @@
    "project": "bum",
    "cadence": "Daily 7:15 AM",
    "state": "idle",
-   "last_run": "2026-12-30T07:15:00-05:00",
+   "last_run": "2026-12-31T07:15:00-05:00",
    "current_task": "Daily production health check completed - all checks passed",
    "summary": "All checks passed: 21 URLs 200 (11 core + 10 guide/blog), registry.json valid JSON, homepage lede present, pdf-merger FAQ JSON-LD present, all 10 guide/blog pages 200 with prose blog-wide and no duplicate H1/H2, lede CSS no 610px and .lede max-width is none only, Interview Studio 200 with Permissions-Policy camera=(), microphone=(), geolocation=() unchanged (standing microphone block).",
    "deliverables": [
@@ -1722,16 +1729,11 @@
    "name": "Fleet E2E suite",
    "project": "bum",
    "cadence": "Daily 9:00 AM",
-   "state": "idle",
-   "last_run": "2026-12-30T14:07:05Z",
+   "state": "failed",
+   "last_run": "2026-12-31T14:09:33Z",
    "current_task": "Daily Playwright run vs staging",
-   "summary": "E2E run 2026-12-30 vs staging: 133 passed, 0 failed, 0 skipped (smoke + smoke-mobile + weekly)",
+   "summary": "E2E run 2026-12-31 vs staging: 131 passed, 2 failed, 0 skipped (smoke + smoke-mobile + weekly)",
    "deliverables": [
-    {
-     "title": "E2E run 2026-12-12: 121 passed, 0 failed",
-     "at": null,
-     "link_or_path": ""
-    },
     {
      "title": "E2E run 2026-12-13: 121 passed, 0 failed",
      "at": null,
@@ -1826,6 +1828,11 @@
      "title": "E2E run 2026-12-30: 133 passed, 0 failed",
      "at": null,
      "link_or_path": ""
+    },
+    {
+     "title": "E2E run 2026-12-31: 131 passed, 2 failed",
+     "at": null,
+     "link_or_path": ""
     }
    ]
   },
@@ -1882,9 +1889,9 @@
    "project": "bum",
    "cadence": "Daily 4:00 PM",
    "state": "idle",
-   "last_run": "2026-12-30T15:57:35-05:00",
+   "last_run": "2026-12-31T15:57:25-05:00",
    "current_task": "None - copy queue empty",
-   "summary": "Queue empty on 2026-12-30 run; no drafts created.",
+   "summary": "Queue empty on 2026-12-31 run; no drafts created.",
    "deliverables": []
   },
   {
@@ -1893,10 +1900,15 @@
    "project": "bum",
    "cadence": "Daily 8:30 PM",
    "state": "idle",
-   "last_run": "2026-12-30T20:30:00-05:00",
+   "last_run": "2026-12-31T20:30:00-05:00",
    "current_task": "Nightly fleet rollup completed",
-   "summary": "Dec 30: QA passed (21 URLs 200), E2E 133 passed/0 failed vs staging, competitor last ran Dec 28 (PDF24 expanded Dec 26, others unchanged), copy queue empty, analytics last digest Dec 29 (48 pageviews, 0 signups/completions), Runpod no report since Dec 13 (scout closed by Leon). Desk: 0 Ready, 0 Briefed/Running, all 37 rows Filed, nothing waiting on Leon.",
+   "summary": "Dec 31: QA passed (21 URLs 200), E2E ledger failed 131 passed/2 failed vs staging (stale registry 51 vs 73 tools after batch 2; fix already pushed and spec reran green Dec 31, staging deploy timed out on test-only commit), competitor last ran Dec 28 (PDF24 expanded Dec 26, others unchanged), copy queue empty, analytics last digest Dec 29 (48 pageviews, 0 signups/completions), events-GM idle Dec 31 (no new top-tier signals), Runpod no report since Dec 13 (scout closed by Leon). Desk: 0 Ready, 0 Briefed/Running, all 37 rows Filed, nothing waiting on Leon.",
    "deliverables": [
+    {
+     "title": "Fleet rollup 2026-12-31",
+     "at": "2026-12-31T20:30:00-05:00",
+     "link_or_path": ""
+    },
     {
      "title": "Fleet rollup 2026-12-30",
      "at": "2026-12-30T20:30:00-05:00",
@@ -1990,11 +2002,6 @@
     {
      "title": "Fleet rollup 2026-12-12",
      "at": "2026-12-12T20:30:00-05:00",
-     "link_or_path": ""
-    },
-    {
-     "title": "Fleet rollup 2026-12-11",
-     "at": "2026-12-11T20:30:00-05:00",
      "link_or_path": ""
     }
    ]
